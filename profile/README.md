@@ -153,18 +153,63 @@ GitHub Actions · Event-Driven Workflows · CI/CD
 
 ---
 
+
 ## Our Philosophy
 
-We believe intelligent systems should be:
+At RuntimeSystems, we believe intelligence is not
+a replacement for engineering discipline. It is
+an extension of it.
 
-- Reliable by design
-- Secure by default
-- Observable at every layer
-- Efficient by architecture
-- Autonomous within defined boundaries
-- Measurable through real engineering outcomes
+We design systems around the following principles:
 
-Artificial intelligence should enhance engineering decisions, not replace engineering discipline.
+- **Reliability by Design** — Reliability is an
+  architectural responsibility, not an operational afterthought.
+
+- **Security by Default** — Every system must operate
+  within explicit trust boundaries and least-privilege policies.
+
+- **Evidence-Driven Engineering** — Decisions must be
+  grounded in observable data, measurable behavior and
+  verifiable evidence rather than assumptions.
+
+- **Observability as a Foundation** — Systems should
+  continuously provide the context required to understand
+  their behavior and operational state.
+
+- **Efficiency by Architecture** — Performance,
+  scalability and resource efficiency must be considered
+  throughout the engineering lifecycle.
+
+- **Controlled Autonomy** — Intelligent agents should
+  operate within well-defined boundaries, with human
+  oversight for critical decisions.
+
+- **Spec-Driven Development** — Requirements, constraints
+  and expected behavior should guide implementation.
+
+- **Modularity and Composability** — Complex problems
+  should be solved through specialized, interoperable
+  components rather than unnecessary monolithic complexity.
+
+- **Continuous Learning** — Feedback, incidents and
+  validated outcomes should contribute to continuous
+  system improvement.
+
+- **Measurable Impact** — Every optimization and
+  engineering decision should aim to produce measurable,
+  reproducible and meaningful outcomes.
+
+Our approach follows a continuous intelligence cycle:
+
+**Observe → Understand → Decide → Validate → Act → Learn**
+
+We believe automation without context creates risk,
+intelligence without evidence creates uncertainty,
+and autonomy without boundaries creates instability.
+
+Our mission is to build systems that turn complexity
+into understanding, understanding into decisions,
+and decisions into measurable outcomes.
 
 ---
 
